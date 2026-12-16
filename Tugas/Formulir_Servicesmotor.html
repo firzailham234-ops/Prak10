@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Service Motor</title>
+</head>
+<body>
+
+    <h2>FORMULIR PENDAFTARAN SERVICE MOTOR</h2>
+
+    <form action="service.php" method="POST">
+
+        <label>Nama Pemilik:</label><br>
+        <input type="text" name="nama" required><br><br>
+
+        <label>Nomor HP:</label><br>
+        <input type="text" name="no_hp" required><br><br>
+
+        <label>Tanggal Service:</label><br>
+        <input type="date" name="tanggal_service" required><br><br>
+
+        <label>Keluhan:</label><br>
+        <textarea name="keluhan" required></textarea><br><br>
+
+        <button type="submit">Simpan Data</button>
+        <button type="reset">Reset</button>
+
+    </form>
+    <a href="servicedata.php">Lihat Semua Data</a>
+
+</body>
+</html>

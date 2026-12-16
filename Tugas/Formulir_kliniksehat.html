@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Klinik Sehat</title>
+</head>
+<body>
+
+    <h2>FORMULIR PENDAFTARAN PASIEN KLINIK SEHAT</h2>
+
+    <form action="klinik.php" method="POST">
+
+        <label>Nama Lengkap:</label><br>
+        <input type="text" name="nama" required><br><br>
+
+        <label>Jenis Kelamin:</label><br>
+        <select name="jenis_kelamin" required>
+            <option value="">-- Pilih --</option>
+            <option value="Laki-laki">Laki-laki</option>
+            <option value="Perempuan">Perempuan</option>
+        </select><br><br>
+
+        <label>Tanggal Lahir:</label><br>
+        <input type="date" name="tanggal_lahir" required><br><br>
+
+        <label>Alamat:</label><br>
+        <textarea name="alamat" required></textarea><br><br>
+
+        <label>Nomor HP:</label><br>
+        <input type="text" name="no_hp" required><br><br>
+
+        <label>Keluhan:</label><br>
+        <textarea name="keluhan" required></textarea><br><br>
+
+        <button type="submit">Simpan Data</button>
+        <button type="reset">Reset</button>
+    </form>
+    <a href="Klinikdata.php">Lihat Semua Data</a>
+
+</body>
+</html>

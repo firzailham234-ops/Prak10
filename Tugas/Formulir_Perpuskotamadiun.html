@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Perpustakaan Kota Madiun</title>
+</head>
+<body>
+
+    <h2>FORMULIR PENDAFTARAN ANGGOTA PERPUSTAKAAN</h2>
+
+    <form action="perpus.php" method="POST">
+
+        <table>
+            <tr>
+                <td>Nama Lengkap</td>
+                <td>:</td>
+                <td><input type="text" name="nama" required></td>
+            </tr>
+
+            <tr>
+                <td>NIK</td>
+                <td>:</td>
+                <td><input type="text" name="nik" required></td>
+            </tr>
+
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td>:</td>
+                <td>
+                    <select name="jenis_kelamin" required>
+                        <option value="">-- Pilih --</option>
+                        <option value="Laki-laki">Laki-laki</option>
+                        <option value="Perempuan">Perempuan</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Alamat</td>
+                <td>:</td>
+                <td><textarea name="alamat" required></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Nomor HP</td>
+                <td>:</td>
+                <td><input type="text" name="no_hp" required></td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td>:</td>
+                <td><input type="email" name="email" required></td>
+            </tr>
+
+            <tr>
+                <td>Jenis Keanggotaan</td>
+                <td>:</td>
+                <td>
+                    <select name="jenis_keanggotaan" required>
+                        <option value="">-- Pilih --</option>
+                        <option value="Pelajar">Pelajar</option>
+                        <option value="Mahasiswa">Mahasiswa</option>
+                        <option value="Umum">Umum</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td></td>
+                <td>
+                    <button type="submit">Simpan Data</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+        </table>
+
+    </form>
+
+    <br>
+
+    <a href="Perpustakaan.php">Lihat Semua Data</a>
+
+</body>
+</html>
